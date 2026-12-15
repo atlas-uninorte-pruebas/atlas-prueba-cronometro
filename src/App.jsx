@@ -75,7 +75,7 @@ export default function App() {
     <main className="page">
       <section className="timer" aria-labelledby="timer-title">
         <span className="eyebrow">ATLAS / PROYECTO DE PRUEBA</span>
-        <h1 id="timer-title">Cronómetro</h1>
+        <h1 id="timer-title">Cronómetro · Revisión 2</h1>
         <p className="description">Configura tu tiempo y comienza la cuenta atrás.</p>
 
         <fieldset className="duration-fields" disabled={running}>
